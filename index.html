@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f7f4ff">
-  <meta name="description" content="A simple to-do app to organize your tasks, plan your day and stay on track.">
-  <title>Your To-Do App — Plan your day</title>
+  <meta name="description" content="Add, edit, delete tasks right from your home screen.">
+  <title>To-Do Widget: Lists & Tasks</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
     :root {
@@ -80,32 +80,45 @@
       margin: clamp(70px, 13vh, 110px) auto 0;
     }
     .store-button {
-      min-height: 145px;
-      padding: 22px 30px;
-      border-radius: 34px;
-      background: var(--button);
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 28px;
-      text-decoration: none;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .store-button:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 24px rgba(52, 46, 100, .10);
-    }
-    .store-button svg { width: 70px; height: 70px; flex: 0 0 auto; }
-    .store-copy { text-align: left; }
-    .store-copy small { display: block; font-size: clamp(1rem, 3vw, 1.45rem); }
-    .store-copy strong {
-      display: block;
-      font-size: clamp(1.8rem, 5.5vw, 2.65rem);
-      font-weight: 500;
-      line-height: 1.15;
-      white-space: nowrap;
-    }
+    min-height: 90px;
+    padding: 13px 22px;
+    border-radius: 12px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    text-decoration: none;
+    transition: transform .18s ease;
+}
+
+.store-button:hover {
+    transform: translateY(-2px);
+}
+
+.store-button svg {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+}
+
+.store-copy {
+    text-align: left;
+}
+
+.store-copy small {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.store-copy strong {
+    display: block;
+    font-size: 32px;
+    font-weight: 500;
+    white-space: nowrap;
+}
     .features {
       margin: 76px auto 0;
       display: grid;
@@ -154,9 +167,7 @@
 <body>
   <div class="page">
     <header>
-      <!-- Change this to your app's name -->
-      <a class="brand" href="./">Your To-Do App</a>
-      <div class="language"><strong>Eng</strong></div>
+      <a class="brand" href="./">To-do Widget</a>
     </header>
 
     <main>
@@ -168,27 +179,31 @@
         </svg>
       </div>
 
-      <h1>Make every day more productive</h1>
+      <h1>Create simple list widgets</h1>
       <p class="intro">
-        Plan your day, organize your tasks and keep track of what matters.
-        A simple way to turn your to-do list into things done.
+        Manage your tasks on the go. Add, edit and delete tasks right from your home screen!
       </p>
 
-      <div class="download">
-        <!-- Replace # with your app's Google Play listing URL when it is published. -->
-        <a class="store-button" href="#" aria-label="Get it on Google Play">
-          <svg viewBox="0 0 512 512" aria-hidden="true">
-            <path fill="#191827" d="M54 35c-9 8-14 20-14 36v370c0 16 5 28 14 36l211-221L54 35z"/>
-            <path fill="#191827" d="M294 220L92 16c12-5 27-3 42 5l259 143-99 56z"/>
-            <path fill="#191827" d="M393 348L134 491c-15 8-30 10-42 5l202-204 99 56z"/>
-            <path fill="#191827" d="M418 177l-98 56 0 46 98 56c30-17 30-85 0-102z"/>
-          </svg>
-          <span class="store-copy">
-            <small>Get it on</small>
-            <strong>Google Play</strong>
-          </span>
-        </a>
-      </div>
+     <a class="store-button" href="https://play.google.com/store/apps/details?id=com.widget.android.todowigdetapp"
+   aria-label="Get it on Google Play">
+
+  <svg viewBox="0 0 512 512" aria-hidden="true">
+    <path d="M65 35C53 42 47 55 47 73v366c0 18 6 31 18 38l205-221L65 35z"
+          fill="#00C3FF"/>
+    <path d="M65 35l205 221 84-91L105 28c-15-9-29-7-40 7z"
+          fill="#00E58A"/>
+    <path d="M65 477l205-221 84 91-249 141c-15 9-29 7-40-11z"
+          fill="#FF5668"/>
+    <path d="M270 256l84-91 92 53c25 14 25 62 0 76l-92 53-84-91z"
+          fill="#FFCE35"/>
+  </svg>
+
+  <span class="store-copy">
+    <small>GET IT ON</small>
+    <strong>Google Play</strong>
+  </span>
+
+</a>
 
       <section class="features" aria-label="App features">
         <article class="feature">
@@ -207,10 +222,11 @@
     </main>
 
     <footer>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:you@example.com">Contact</a>
-      <span>© <span id="year"></span> Your To-Do App</span>
-    </footer>
+    <a href="privacy-policy.html">Privacy Policy</a> •
+    <a href="mailto:inquiries.plannerapps@gmail.com">Contact Support</a>
+    <span>© <span id="year"></span> Planner Apps</span>
+  </footer>
+
   </div>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
